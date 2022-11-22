@@ -25,7 +25,7 @@
 # (Bonus) Auto-save
 * Pages that a user is editing are saved automatically on an timed interval.
 
-# (Bonus) Reminders
-* User's can mark notes as reminders.
-* Reminder notes are displayed in the reminder section of the user's dashboard.
-* Reminder notes can be marked as complete and will be removed from the reminder section.
+# (Bonus) Bookmarks
+* User's can bookmark pages.
+* Bookmarked pages are displayed in the bookmarked section of the user's dashboard.
+* Bookmarks can be removed from pages and those pages will be removed from the bookmarked section of the dashboard.
