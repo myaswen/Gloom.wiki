@@ -5,6 +5,7 @@
   * When I enter invalid data, I should receive error messages telling me what is wrong.
 * I would also like the ability to log out, and log back in.
 * I would like the ability to edit the background image of my dashboard, in order to personalize my experience.
+* I would like a scratch-pad on my dashboard so I can write quick notes.
 
 # Notebooks
 * As a registered user, I would like to create a notebook to organize my pages.
