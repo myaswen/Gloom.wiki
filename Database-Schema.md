@@ -1,1 +1,1 @@
-![Database schema for Gloom](https://i.imgur.com/k2iLxIz.png)
+![Database schema for Gloom](https://i.imgur.com/DIksKpD.png)
