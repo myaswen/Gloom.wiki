@@ -20,7 +20,7 @@
 * Users can search for all pages with a specified tag.
 
 # Rich-text Editing
-* Note Data is stored, displayed, and edited as rich-text.
+* Page data is stored, displayed, and edited as rich-text.
 
 # (Bonus) Auto-save
 * Pages that a user is editing are saved automatically on an timed interval.
