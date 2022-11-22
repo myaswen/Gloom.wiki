@@ -18,12 +18,16 @@
 # Tags
 * Users can add and remove custom tags to a page.
 * Users can search for all pages with a specified tag.
+* Tags are displayed on the pages themselves, as well as the page previews.
 
-# Rich-text Editing
+# Tasks
+* Users can create tasks with due dates.
+* Tasks can be marked as completed.
+* Tasks can be updated and deleted.
+* Tasks can be viewed in the task menu.
+
+# (Bonus) Rich-text Editing
 * Page data is stored, displayed, and edited as rich-text.
-
-# (Bonus) Auto-save
-* Pages that a user is editing are saved automatically on an timed interval.
 
 # (Bonus) Bookmarks
 * User's can bookmark pages.
