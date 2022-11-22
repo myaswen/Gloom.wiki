@@ -16,7 +16,8 @@
 * Users can edit and delete their notebooks.
 
 # Tags
-* Users can add and remove custom tags to a page.
+* Users can create custom tags.
+* Users can add and remove tags to a page.
 * Users can search for all pages with a specified tag.
 * Tags are displayed on the pages themselves, as well as the page previews.
 
