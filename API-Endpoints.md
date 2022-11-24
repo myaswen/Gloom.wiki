@@ -754,13 +754,24 @@ Returns all the tasks that the current user has made.
 
     ```json
     {
-        "Tasks": [
+        "DueDate": [
             {
                 "id": 1,
                 "userId": 1,
                 "content": "Learn recursion",
                 "complete": false,
                 "dueDate": "2021-11-21 20:39:36",
+                "createdAt": "2021-11-19 20:39:36",
+                "updatedAt": "2021-11-19 20:39:36"
+            }
+        ],
+        "NoDueDate": [
+            {
+                "id": 2,
+                "userId": 1,
+                "content": "Learn more recursion",
+                "complete": false,
+                "dueDate": null,
                 "createdAt": "2021-11-19 20:39:36",
                 "updatedAt": "2021-11-19 20:39:36"
             }
@@ -878,7 +889,36 @@ Delete a task of the current user.
 * Errors:
   * Task not found: 404
 
-## DASHBOARD
+## SCRATCHPADS
+
+### Get the current user's scratchpad
+
+Returns the current user's scratchpad.
+
+* Require Authentication: true
+* Require Authorization: true
+* Request
+  * Method: GET
+  * URL: /api/scratchpads
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+        "id": 1,
+        "userId": 1,
+        "content": "Learn more recursion",
+        "updatedAt": "2021-11-19 20:39:36"
+    }
+    ```
+
+* Errors:
+  * Scratchpad not found: 404
 
 ### Edit scratchpad
 
@@ -917,6 +957,8 @@ Make an edit to a user's scratchpad.
 * Errors:
   * Scratchpad not found: 404
   * Invalid data: 400
+
+## DASHBOARD
 
 ### Change dashboard image
 
