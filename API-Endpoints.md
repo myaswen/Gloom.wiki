@@ -448,13 +448,7 @@ Create a notebook that belongs to the current user.
   * URL: /api/notebooks
   * Headers:
     * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-        "name": "JavaScript Fundamentals",
-    }
-    ```
+  * Body: none
 
 * Successful Response
   * Status Code: 201
@@ -490,7 +484,7 @@ Edit a notebook that belongs to the current user.
 
     ```json
     {
-        "name": "Intermediate JavaScript",
+        "name": "Intermediate JavaScript"
     }
     ```
 
@@ -617,6 +611,74 @@ Create a tag that belongs to the current user.
 * Errors:
   * Invalid data: 400
 
+### Delete a tag
+
+Delete a tag that belongs to the current user.
+
+* Require Authentication: true
+* Require Authorization: true
+* Request
+  * Method: DELETE
+  * URL: /api/tags/:tagId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+        "status": "Successfully deleted"
+    }
+    ```
+
+* Errors:
+  * Tag not found: 404
+
+### Get all of the pages that belong to a tag
+
+Returns all the pages that belong to a specific tag, that the current user has made.
+
+* Require Authentication: true
+* Require Authorization: true
+* Request
+  * Method: GET
+  * URL: /api/tags/:tagId/pages
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+        "Pages": [
+            {
+                "id": 1,
+                "userId": 1,
+                "notebookId": 1,
+                "bookmarked": false,
+                "title": "Intro to Arrays",
+                "content": "A long string explaining arrays.",
+                "createdAt": "2021-11-19 20:39:36",
+                "updatedAt": "2021-11-19 20:39:36",
+                "Tags": [
+                    "javascript",
+                    "intro",
+                    "arrays"
+                ]
+            }
+        ]
+    }
+    ```
+
+* Errors:
+  * Tag not found: 404
+
 ### Add a tag to a page
 
 Add a tag to a page, specified by id, that belongs to the current user.
@@ -669,32 +731,6 @@ Remove a tag from a page, specified by id, that belongs to the current user.
 
 * Errors:
   * Page not found: 404
-  * Tag not found: 404
-
-### Delete a tag
-
-Delete a tag that belongs to the current user.
-
-* Require Authentication: true
-* Require Authorization: true
-* Request
-  * Method: DELETE
-  * URL: /api/tags/:tagId
-  * Body: none
-
-* Successful Response
-  * Status Code: 200
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-        "status": "Successfully deleted"
-    }
-    ```
-
-* Errors:
   * Tag not found: 404
 
 ## TASKS
