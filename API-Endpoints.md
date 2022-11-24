@@ -968,7 +968,7 @@ Change a user's dashboard image.
 * Require Authorization: true
 * Request
   * Method: PUT
-  * URL: /users
+  * URL: /users/dashboard
   * Headers:
     * Content-Type: application/json
   * Body:
