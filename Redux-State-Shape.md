@@ -9,10 +9,14 @@ store = {
             <pageId>: {<pageData>}
         },
         notebook: {
-            <pageId>: {<pageData>}
+            <notebookId>: {
+                <pageId>: {<pageData>}
+            }
         },
         tag: {
-            <pageId>: {<pageData>}
+            <tagId>: {
+                <pageId>: {<pageData>}
+            }
         }
     },
     tags: {
