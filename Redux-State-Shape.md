@@ -2,10 +2,7 @@
 store = {
     session: {};
     notebooks: {
-        all: {
-            <notebookId>: {notebookData}
-        },
-        current: {notebookData}
+        <notebookId>: {notebookData}
     },
     pages: {
         user: {
@@ -19,10 +16,7 @@ store = {
         }
     },
     tags: {
-        all: {
-            <tagId>: {<tagData>}
-        },
-        current: {<tagData>}
+        <tagId>: {<tagData>}
     },
     tasks: {
         <taskId>: {<taskData>}
