@@ -347,7 +347,8 @@ Edit a page created by the current user.
     ```json
     {
         "title": "Intro to Recursion",
-        "content": "A long string explaining recursion."
+        "content": "A long string explaining recursion.",
+        "bookmarked": false
     }
     ```
 
